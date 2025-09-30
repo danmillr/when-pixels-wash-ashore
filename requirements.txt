@@ -1,0 +1,4 @@
+adafruit-circuitpython-ssd1306>=2.12.10
+adafruit-blinka>=8.42.0
+pillow>=10.3.0
+python-dateutil>=2.9.0
