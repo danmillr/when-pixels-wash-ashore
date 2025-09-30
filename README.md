@@ -61,10 +61,10 @@ HEIGHT=64
 I2C_ADDR=0x3C
 CSV_PATH=/opt/pi-oled-app/data/tuvalu_satellite_passes.csv
 TZ_NAME=UTC
-PAGE_DURATION=4
-SCROLL_SPEED=0
-FONT_PATH=/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf
-FONT_SIZE=11
+PAGE_DURATION=3
+SCROLL_SPEED=0.1
+FONT_PATH=ABCFavoritMonoEdu-Regular.ttf
+FONT_SIZE=14
 SHOW_CLOCK=1
 ```
 Then restart:
